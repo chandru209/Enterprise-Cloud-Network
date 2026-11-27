@@ -17,7 +17,7 @@ The project demonstrates network segmentation, private virtual machine deploymen
 - Configure a secure HTTPS web server.
 
 ## Cloud Architecture
-
+![Enterprise Cloud Network Architecture](Enterprise%20Cloud%20Network%20Architecture.png)
 **Platform:** Google Cloud Platform  
 **Project ID:** `enterprise-cloud-network`  
 **Region:** `asia-south1` (Mumbai)
